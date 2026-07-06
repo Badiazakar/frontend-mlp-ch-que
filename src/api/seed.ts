@@ -4,7 +4,7 @@ export const seedUser: User = {
   id: "u1",
   name: "Badia",
   email: "badia@mlp.com",
-  role: "Comptable",
+  role: "utilisateur",
 };
 
 export const seedBanks: Bank[] = [

@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from "react";
-import { Navigate } from "react-router-dom";
+import { Navigate, Link } from "react-router-dom";
 import { useAuth } from "../context/AuthContext";
 
 export function LoginPage() {
@@ -74,6 +74,14 @@ export function LoginPage() {
           >
             {submitting ? "Connexion…" : "Se connecter"}
           </button>
+
+          {/* Lien déplacé hors du bouton pour une structure correcte */}
+          <div className="text-center text-[13px] text-ink-600" style={{ marginTop: '15px' }}>
+            <span>Pas encore de compte ? </span>
+            <Link to="/register" className="text-accent-600 hover:underline">
+              S'inscrire
+            </Link>
+          </div>
         </form>
       </div>
     </div>

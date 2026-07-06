@@ -7,12 +7,15 @@ import { DashboardPage } from "./pages/DashboardPage";
 import { ChequesPage } from "./pages/ChequesPage";
 import { ClientsPage } from "./pages/ClientsPage";
 import { BanksPage } from "./pages/BanksPage";
+import Register from './components/Register';
+
 
 export default function App() {
   return (
     <BrowserRouter>
       <AuthProvider>
         <Routes>
+          <Route path="/register" element={<Register />} />
           <Route path="/connexion" element={<LoginPage />} />
           <Route
             element={
